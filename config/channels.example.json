@@ -16,14 +16,6 @@
       "language": "en",
       "voice_preference": "male",
       "channel_id": null
-    },
-    {
-      "key": "russian",
-      "display_name": "Автомобильные факты на русском",
-      "handle": null,
-      "language": "ru",
-      "voice_preference": "male",
-      "channel_id": null
     }
   ]
 }
