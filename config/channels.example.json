@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "format": {
+    "aspect_ratio": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "min_seconds": 30,
+    "max_seconds": 45
+  },
+  "publish_interval_hours": 48,
+  "channels": [
+    {
+      "key": "english",
+      "display_name": "Vex_3",
+      "handle": "@vexorlyn_n",
+      "language": "en",
+      "voice_preference": "male",
+      "channel_id": null
+    },
+    {
+      "key": "russian",
+      "display_name": "Автомобильные факты на русском",
+      "handle": null,
+      "language": "ru",
+      "voice_preference": "male",
+      "channel_id": null
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+# Credentials and tokens
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+token*.json
+*.token
+
+# Generated media and caches
+output/
+cache/
+models/
+*.mp4
+*.wav
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
