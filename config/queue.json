@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "channel_id": "UCnv_iIUyz7EcbL2hzkMnzrw",
+  "privacy_status": "public",
+  "publish_interval_hours": 48,
+  "items": [
+    {
+      "id": "audi-4-0-tfsi-hot-v",
+      "status": "queued",
+      "title": "Why These V8 Turbos Sit in the Engine's Valley",
+      "graphic": "hot_v",
+      "tags": ["Audi", "V8", "Turbocharger", "Car Facts", "Engineering"],
+      "source_urls": ["https://uploads.audi-mediacenter.com/system/production/uploaded_files/15938/file/05e3cd3eed820c594bd9c15bbf872bf198bd6fb5/20191114_enAudi_S8_final.pdf"],
+      "script": "Ever wonder why some twin-turbo V8s put both turbos in the valley between cylinder banks? On Audi’s 4.0-liter TFSI, the exhaust ports face inward while the intake ports face outward. That lets the two turbochargers sit close to the exhaust valves inside the engine’s V. Shorter exhaust routes mean fewer flow losses before the turbines, helping the engine respond quickly. Audi calls it a hot-V layout. That tight packaging shortens gas paths but concentrates heat, so Audi insulates the hot components to keep conditions stable. Would you choose compact packaging or cooler turbo placement?"
+    },
+    {
+      "id": "porsche-911-rear-engine-origin",
+      "status": "queued",
+      "title": "The Rear-Engine Idea That Defines the Porsche 911",
+      "graphic": "rear_engine",
+      "tags": ["Porsche 911", "Car History", "Flat Six", "Car Facts"],
+      "source_urls": ["https://newsroom.porsche.com/en/press-kits/911-s-t/60-years-of-the-Porsche-911.html"],
+      "script": "Here’s the unusual idea that became the Porsche 911’s signature: putting the engine behind the rear axle. The first 911 arrived in 1963 with a two-liter, air-cooled flat-six at the back. Porsche rated it at 130 metric horsepower and a top speed of 210 kilometers per hour. That layout left room for a small rear seat and a luggage compartment, while giving the car a very distinct balance. Porsche kept developing the concept for decades. Would you drive a rear-engined sports car?"
+    },
+    {
+      "id": "bmw-m3-inline-six-2025",
+      "status": "queued",
+      "title": "The 2025 BMW M3's Two Inline-Six Power Levels",
+      "graphic": "inline_six",
+      "tags": ["BMW M3", "Inline Six", "Turbo", "Car Facts"],
+      "source_urls": ["https://www.press.bmwgroup.com/usa/article/detail/T0442408EN_US/the-new-2025-bmw-m3?language=en_US"],
+      "script": "The 2025 BMW M3 keeps a layout enthusiasts love: an inline-six. BMW lists the engine at 2,993 cubic centimeters, with two mono-scroll turbochargers. In the regular M3 specification, the U.S. sheet lists 473 horsepower and 406 pound-feet of torque. The Competition version is listed at 503 horsepower and 479 pound-feet. Same basic engine layout, two different output levels. The inline-six sits under a sedan body, but this is still a dedicated performance model. Which would you pick: standard or Competition?"
+    }
+  ]
+}
