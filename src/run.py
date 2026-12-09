@@ -34,7 +34,14 @@ def read_json(path: Path, default: dict) -> dict:
 
 def get_font(size: int, bold: bool = False):
     name = "DejaVuSans-Bold.ttf" if bold else "DejaVuSans.ttf"
-    return ImageFont.truetype(f"/usr/share/fonts/truetype/dejavu/{name}", size)
+    candidates = [
+        Path("/usr/share/fonts/truetype/dejavu") / name,
+        Path("C:/Windows/Fonts/arialbd.ttf" if bold else "C:/Windows/Fonts/arial.ttf"),
+    ]
+    selected = next((path for path in candidates if path.is_file()), None)
+    if selected is None:
+        raise RuntimeError("Install DejaVu Sans or Arial fonts to render the video.")
+    return ImageFont.truetype(str(selected), size)
 
 
 def wrap_text(draw, text: str, selected_font, max_width: int) -> list[str]:
@@ -169,9 +176,10 @@ def youtube_client(expected_id: str):
     credentials.refresh(Request())
     service = build("youtube", "v3", credentials=credentials, cache_discovery=False)
     channels = service.channels().list(part="id,contentDetails", mine=True).execute().get("items", [])
-    if len(channels) != 1 or channels[0].get("id") != expected_id:
-        raise RuntimeError("Authenticated account is not Vex_3; upload cancelled.")
-    return service, channels[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    matching = [channel for channel in channels if channel.get("id") == expected_id]
+    if len(matching) != 1:
+        raise RuntimeError("Authenticated account cannot select Vex_3; upload cancelled.")
+    return service, matching[0]["contentDetails"]["relatedPlaylists"]["uploads"]
 
 
 def uploads_list(service, playlist_id: str) -> list[dict]:
