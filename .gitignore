@@ -1,11 +1,26 @@
-/client_secret.json
+# Credentials and tokens
+.env
+.env.*
+!.env.example
+credentials*.json
+client_secret*.json
+token*.json
+*.token
 /.secrets/
-/token.json
-*.wav
+
+# Generated media and caches
+output/
+cache/
+models/
+rendered/
+tmp/
 *.mp4
+*.wav
 *.onnx
 *.onnx.json
-/rendered/
-/tmp/
+
+# Python
 __pycache__/
 *.py[cod]
+.venv/
+venv/
